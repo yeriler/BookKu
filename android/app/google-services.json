@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44909551848",
+    "project_id": "bookku-c113e",
+    "storage_bucket": "bookku-c113e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44909551848:android:2022440b1a73d781cfe95d",
+        "android_client_info": {
+          "package_name": "com.example.bookku_fix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx6VWztqMxY9fbj3MSGKIqkJwVUteyRqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

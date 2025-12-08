@@ -1,0 +1,40 @@
+name: bookku_fix
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- UI & Utilities ---
+  cupertino_icons: ^1.0.6
+  shared_preferences: ^2.2.2
+  supabase_flutter: ^2.6.0  # Check for latest version
+  image_picker: ^1.1.2      # For selecting images from gallery
+  audioplayers: ^6.0.0
+  vibration: ^1.8.4
+  flutter_local_notifications: ^16.0.0
+  timezone: ^0.9.2
+
+  # --- FIREBASE (VERSI STABIL & PASTI JALAN) ---
+  # Jangan ubah angka ini manual! 
+  # Paket ini saling berpasangan (Core v2 cocok dengan Auth v4, dst)
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  cloud_firestore: ^4.15.8
+  firebase_storage: ^11.6.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
