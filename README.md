@@ -48,7 +48,7 @@ State Management: Native setState & Streams
 _____________________________________________________
     📸 Tangkapan Layar (Screenshots)
 
-| Halaman Utama (Home) | Halaman Baca (Reader) | Koleksi Cerita Saya |
+| Halaman Utama (Home) | Halaman Baca (Reader) | Halaman Akun Pengguna |
 | :---: | :---: | :---: |
 | <img src="screenshots/home.png" width="200" /> | <img src="screenshots/reader.png" width="200" /> | <img src="screenshots/account.png" width="200" /> |
 _____________________________________________________
